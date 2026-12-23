@@ -1,48 +1,9 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="960" alt="Emre · UI/UX & Interface Designer">
-</p>
-
-<p align="center">
-  <a href="https://moonshred.net/"><img alt="Moonshred" src="https://img.shields.io/badge/Moonshred-30244B?style=for-the-badge&amp;logo=godotengine&amp;logoColor=E9DDFF"></a>
-  <a href="https://discord.com/users/294137739929059328"><img alt="Discord" src="https://img.shields.io/badge/Discord-30244B?style=for-the-badge&amp;logo=discord&amp;logoColor=E9DDFF"></a>
-  <a href="https://x.com/ipatavatsizz"><img alt="X" src="https://img.shields.io/badge/X-30244B?style=for-the-badge&amp;logo=x&amp;logoColor=E9DDFF"></a>
-  <a href="mailto:emredoger442003@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-30244B?style=for-the-badge&amp;logo=gmail&amp;logoColor=E9DDFF"></a>
-</p>
-
-## ✦ About me
-
-<img align="right" width="112" src="https://github.com/user-attachments/assets/fabf3a2c-a91d-40a9-befb-6d16df9da2fc" alt="Emre's avatar">
-
-I’m **Emre Döğer**, a UI/UX and interface designer with a background in coding. I work across web, desktop, and games, from designing reusable interface components to refining how they feel in a working build. I pay particular attention to typography, spacing, motion, and interaction feedback.
-
-- **UI/UX design** — User-centered interfaces with a distinct visual identity.
-- **Web interfaces** — Translating designs into web experiences with Vue, React, and Tailwind CSS.
-- **Design systems** — Reusable components and style guides that keep products consistent as they grow.
-
-## ✦ Selected work
-
-- 🏨 **[Lobby Pop](https://moonshred.net/projects/lobby-pop/)** · A hotel management game I’m developing in Godot. I work on the in-game interface, guest interactions, and the 3D spaces players move through.
-- 🌙 **[Moonshred](https://moonshred.net/)** · The bilingual website I built for my indie game work, with a dedicated page for Lobby Pop.
-- 📦 **[ZombieBuddy Installer](https://github.com/ipatavatsizz/zbinstaller)** · A cross-platform desktop installer for the ZombieBuddy mod for Project Zomboid.
-- 🎧 **[YTubic](https://github.com/NUber-dev/YTubic/pull/133)** · An open-source contribution to a YouTube Music desktop client, fixing Repeat One playback on WebKit.
-
-## ✦ Tools
-
-<img src="https://skillicons.dev/icons?i=figma,vue,react,vite,tailwind,ts,godot,blender&amp;perline=4&amp;theme=dark" width="224" alt="Figma, Vue, React, Vite, Tailwind CSS, TypeScript, Godot, and Blender">
-
-<details>
-<summary>See the full toolkit</summary>
-
-- **Design** · Figma
-- **Frontend** · Vue, React, Vite, Tailwind CSS, TypeScript, JavaScript, HTML, CSS
-- **Game development & 3D** · Godot, GDScript, Blender
-
-</details>
-
-## ✦ The Maestro
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/9d3f7172-8a90-4764-aa63-899b359c2065" width="400" alt="The Maestro GIF">
-  <br>
-  <em>“Je tua del jan il mio pado kilever.”</em>
+<a href="https://studiodworks.dev/lobby-pop/"><picture><source media="(max-width: 640px)" srcset="./assets/hero-phone.webp"><img src="./assets/hero.webp" align="top" width="100%" alt="The Lobby Pop promo clip: Eli the bellhop takes selfies all over the hotel, then a crowd of fans chases him down the street."></picture></a>
+<picture><source media="(max-width: 640px)" srcset="./assets/name-phone.svg"><img src="./assets/name.svg" align="top" width="100%" alt="Emre Döğer, game developer at Studio Dworks, Türkiye. I build games, and the web, mobile and desktop software around them."></picture>
+<a href="https://studiodworks.dev"><picture><source media="(max-width: 640px)" srcset="./assets/btn-studio-phone.svg"><img src="./assets/btn-studio.svg" align="top" width="40%" alt="Studio Dworks"></picture></a><a href="https://x.com/ipatavatsizz"><picture><source media="(max-width: 640px)" srcset="./assets/btn-x-phone.svg"><img src="./assets/btn-x.svg" align="top" width="25%" alt="X"></picture></a><a href="mailto:emre@studiodworks.dev"><picture><source media="(max-width: 640px)" srcset="./assets/btn-email-phone.svg"><img src="./assets/btn-email.svg" align="top" width="35%" alt="Email"></picture></a>
+<picture><source media="(max-width: 640px)" srcset="./assets/hello-phone.svg"><img src="./assets/hello.svg" align="top" width="100%" alt="I've been writing code for fun since I was a kid. It started as a hobby and spread to websites, mobile apps, desktop tools and games. Today I put all of it into making games that are hard to put down, under my own studio, Studio Dworks. I work with AI every day. It lets me take on projects that would normally need a bigger team."></picture>
+<a href="https://studiodworks.dev/lobby-pop/"><img src="./assets/lobby-pop.webp" align="top" width="100%" alt="Lobby Pop key art: Eli the bellhop leans on a luggage cart in front of the hotel while guests arrive."></a>
+<a href="https://studiodworks.dev/lobby-pop/"><picture><source media="(max-width: 640px)" srcset="./assets/game-phone.svg"><img src="./assets/game.svg" align="top" width="100%" alt="Now building: Lobby Pop. A hotel management game for phones. You check guests in, cook their meals, do their laundry and turn a small lobby into a busy hotel. Some guests come back with a story of their own, like a magician who keeps losing things. Check in at the hotel: studiodworks.dev/lobby-pop"></picture></a>
+<picture><source media="(max-width: 640px)" srcset="./assets/inside-phone.svg"><img src="./assets/inside.svg" align="top" width="100%" alt="What's inside. Web: TypeScript, Vue, React, Tailwind. Games: Godot, GDScript, shaders, Blender. Desktop: Rust, Tauri. Backend: Node.js, Firebase, Cloudflare. Mobile: Android, iOS, Java, Swift."></picture>
 </p>
